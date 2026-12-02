@@ -34,9 +34,7 @@
   <p class="name">Pocketscore</p>
   <h1>Music shared from Pocketscore</h1>
   <a class="open" id="open" hidden>Open in Pocketscore</a>
-  <p id="has-app" hidden>If Pocketscore is on this phone, this opens the music in it.</p>
   <p id="no-music" hidden>This link has no music in it.</p>
-  <p>Pocketscore isn't in the App Store yet.</p>
 </main>
 <script>
   // The music is in the part of the address after the #, which a browser
@@ -48,7 +46,6 @@
       var open = document.getElementById('open');
       open.href = 'pocketscore://open' + hash;
       open.hidden = false;
-      document.getElementById('has-app').hidden = false;
     } else {
       document.getElementById('no-music').hidden = false;
     }
