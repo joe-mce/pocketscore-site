@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8UXUG9QXU8.com.pocketscore.app"],
+        "components": [
+          { "/": "/open", "comment": "Music shared from Pocketscore. The music is after the #, which never reaches this site." }
+        ]
+      }
+    ]
+  }
+}
